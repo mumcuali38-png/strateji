@@ -1,0 +1,158 @@
+{
+ "fetchedAt": 1796484601610,
+ "fmp": "yok",
+ "events": [
+  {
+   "id": "ff-EUR-1795950900000-SpanishParliamentaryElec",
+   "t": 1795950900000,
+   "currency": "EUR",
+   "impact": "Medium",
+   "title": "Spanish Parliamentary Election",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-EUR-1796023740000-GermanPrelimCPImm",
+   "t": 1796023740000,
+   "currency": "EUR",
+   "impact": "Medium",
+   "title": "German Prelim CPI m/m",
+   "forecast": "-0.3%",
+   "previous": "-0.2%",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-EUR-1796049000000-ECBPresidentLagardeSpeak",
+   "t": 1796049000000,
+   "currency": "EUR",
+   "impact": "Medium",
+   "title": "ECB President Lagarde Speaks",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-EUR-1796056200000-ECBPresidentLagardeSpeak",
+   "t": 1796056200000,
+   "currency": "EUR",
+   "impact": "Medium",
+   "title": "ECB President Lagarde Speaks",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-EUR-1796119200000-CoreCPIFlashEstimateyy",
+   "t": 1796119200000,
+   "currency": "EUR",
+   "impact": "Medium",
+   "title": "Core CPI Flash Estimate y/y",
+   "forecast": "2.6%",
+   "previous": "2.5%",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-EUR-1796119200000-CPIFlashEstimateyy",
+   "t": 1796119200000,
+   "currency": "EUR",
+   "impact": "Medium",
+   "title": "CPI Flash Estimate y/y",
+   "forecast": "3.8%",
+   "previous": "4.0%",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796137200000-ISMManufacturingPMI",
+   "t": 1796137200000,
+   "currency": "USD",
+   "impact": "Medium",
+   "title": "ISM Manufacturing PMI",
+   "forecast": "55.0",
+   "previous": "55.5",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796137200000-JOLTSJobOpenings",
+   "t": 1796137200000,
+   "currency": "USD",
+   "impact": "Medium",
+   "title": "JOLTS Job Openings",
+   "forecast": "7.44M",
+   "previous": "7.52M",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-EUR-1796200800000-ECBPresidentLagardeSpeak",
+   "t": 1796200800000,
+   "currency": "EUR",
+   "impact": "Medium",
+   "title": "ECB President Lagarde Speaks",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-EUR-1796288400000-ECBPresidentLagardeSpeak",
+   "t": 1796288400000,
+   "currency": "EUR",
+   "impact": "Medium",
+   "title": "ECB President Lagarde Speaks",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796310000000-ISMServicesPMI",
+   "t": 1796310000000,
+   "currency": "USD",
+   "impact": "Medium",
+   "title": "ISM Services PMI",
+   "forecast": "54.6",
+   "previous": "54.5",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796391000000-AverageHourlyEarningsmm",
+   "t": 1796391000000,
+   "currency": "USD",
+   "impact": "High",
+   "title": "Average Hourly Earnings m/m",
+   "forecast": "0.3%",
+   "previous": "0.4%",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796391000000-NonFarmEmploymentChange",
+   "t": 1796391000000,
+   "currency": "USD",
+   "impact": "High",
+   "title": "Non-Farm Employment Change",
+   "forecast": "92K",
+   "previous": "165K",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796391000000-UnemploymentRate",
+   "t": 1796391000000,
+   "currency": "USD",
+   "impact": "High",
+   "title": "Unemployment Rate",
+   "forecast": "4.1%",
+   "previous": "4.1%",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796396400000-PrelimUoMConsumerSentime",
+   "t": 1796396400000,
+   "currency": "USD",
+   "impact": "Medium",
+   "title": "Prelim UoM Consumer Sentiment",
+   "forecast": "53.4",
+   "previous": "51.0",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796396400000-PrelimUoMInflationExpect",
+   "t": 1796396400000,
+   "currency": "USD",
+   "impact": "Medium",
+   "title": "Prelim UoM Inflation Expectations",
+   "previous": "4.3%",
+   "source": "Forex Factory"
+  }
+ ],
+ "headlines": [],
+ "ffFetchedAt": 1796484601610,
+ "stale": false
+}
