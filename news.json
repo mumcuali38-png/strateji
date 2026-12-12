@@ -1,0 +1,133 @@
+{
+ "fetchedAt": 1797107902855,
+ "fmp": "yok",
+ "events": [
+  {
+   "id": "ff-GBP-1796634900000-BOEGovBaileySpeaks",
+   "t": 1796634900000,
+   "currency": "GBP",
+   "impact": "Medium",
+   "title": "BOE Gov Bailey Speaks",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-EUR-1796650200000-ECBPresidentDesignateHer",
+   "t": 1796650200000,
+   "currency": "EUR",
+   "impact": "High",
+   "title": "ECB President-Designate Hernandez de Cos Speaks",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796740200000-TreasurySecBessentSpeaks",
+   "t": 1796740200000,
+   "currency": "USD",
+   "impact": "Medium",
+   "title": "Treasury Sec Bessent Speaks",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-EUR-1796807400000-ECBPresidentLagardeSpeak",
+   "t": 1796807400000,
+   "currency": "EUR",
+   "impact": "Medium",
+   "title": "ECB President Lagarde Speaks",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796842800000-FederalFundsRate",
+   "t": 1796842800000,
+   "currency": "USD",
+   "impact": "High",
+   "title": "Federal Funds Rate",
+   "forecast": "4.25%",
+   "previous": "4.00%",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796842800000-FOMCEconomicProjections",
+   "t": 1796842800000,
+   "currency": "USD",
+   "impact": "High",
+   "title": "FOMC Economic Projections",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796842800000-FOMCStatement",
+   "t": 1796842800000,
+   "currency": "USD",
+   "impact": "High",
+   "title": "FOMC Statement",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796844600000-FOMCPressConference",
+   "t": 1796844600000,
+   "currency": "USD",
+   "impact": "High",
+   "title": "FOMC Press Conference",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796909400000-CoreCPImm",
+   "t": 1796909400000,
+   "currency": "USD",
+   "impact": "High",
+   "title": "Core CPI m/m",
+   "forecast": "0.2%",
+   "previous": "0.3%",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796909400000-CoreCPIyy",
+   "t": 1796909400000,
+   "currency": "USD",
+   "impact": "High",
+   "title": "Core CPI y/y",
+   "forecast": "2.9%",
+   "previous": "2.6%",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796909400000-CPImm",
+   "t": 1796909400000,
+   "currency": "USD",
+   "impact": "High",
+   "title": "CPI m/m",
+   "forecast": "-0.1%",
+   "previous": "0.4%",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1796909400000-CPIyy",
+   "t": 1796909400000,
+   "currency": "USD",
+   "impact": "High",
+   "title": "CPI y/y",
+   "forecast": "3.7%",
+   "previous": "3.7%",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-GBP-1796972400000-GDPmm",
+   "t": 1796972400000,
+   "currency": "GBP",
+   "impact": "High",
+   "title": "GDP m/m",
+   "forecast": "0.1%",
+   "previous": "0.2%",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1797015600000-FOMCMemberWallerSpeaks",
+   "t": 1797015600000,
+   "currency": "USD",
+   "impact": "Medium",
+   "title": "FOMC Member Waller Speaks",
+   "source": "Forex Factory"
+  }
+ ],
+ "headlines": [],
+ "ffFetchedAt": 1797107902855,
+ "stale": false
+}
