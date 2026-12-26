@@ -1,0 +1,49 @@
+{
+ "fetchedAt": 1798285008593,
+ "fmp": "yok",
+ "events": [
+  {
+   "id": "ff-USD-1797951600000-CBConsumerConfidence",
+   "t": 1797951600000,
+   "currency": "USD",
+   "impact": "Medium",
+   "title": "CB Consumer Confidence",
+   "forecast": "101.6",
+   "previous": "103.3",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1798032600000-CorePCEPriceIndexmm",
+   "t": 1798032600000,
+   "currency": "USD",
+   "impact": "High",
+   "title": "Core PCE Price Index m/m",
+   "forecast": "0.2%",
+   "previous": "0.3%",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1798032600000-FinalGDPqq",
+   "t": 1798032600000,
+   "currency": "USD",
+   "impact": "High",
+   "title": "Final GDP q/q",
+   "forecast": "4.3%",
+   "previous": "4.3%",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1798032600000-FinalGDPPriceIndexqq",
+   "t": 1798032600000,
+   "currency": "USD",
+   "impact": "Medium",
+   "title": "Final GDP Price Index q/q",
+   "forecast": "1.9%",
+   "previous": "1.9%",
+   "source": "Forex Factory"
+  }
+ ],
+ "headlines": [],
+ "ffFetchedAt": 1798285008593,
+ "stale": false
+}
