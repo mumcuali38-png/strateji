@@ -1,0 +1,33 @@
+{
+ "fetchedAt": 1798891562135,
+ "fmp": "yok",
+ "events": [
+  {
+   "id": "ff-USD-1798468200000-PresidentTrumpSpeaks",
+   "t": 1798468200000,
+   "currency": "USD",
+   "impact": "Medium",
+   "title": "President Trump Speaks",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1798657200000-FOMCMeetingMinutes",
+   "t": 1798657200000,
+   "currency": "USD",
+   "impact": "High",
+   "title": "FOMC Meeting Minutes",
+   "source": "Forex Factory"
+  },
+  {
+   "id": "ff-USD-1798898400000-PresidentTrumpSpeaks",
+   "t": 1798898400000,
+   "currency": "USD",
+   "impact": "Medium",
+   "title": "President Trump Speaks",
+   "source": "Forex Factory"
+  }
+ ],
+ "headlines": [],
+ "ffFetchedAt": 1798891562135,
+ "stale": false
+}
